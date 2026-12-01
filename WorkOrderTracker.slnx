@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/WorkOrderTracker.Core/WorkOrderTracker.Core.csproj" />
+    <Project Path="src/WorkOrderTracker.Infrastructure/WorkOrderTracker.Infrastructure.csproj" />
+    <Project Path="src/WorkOrderTracker.Api/WorkOrderTracker.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/WorkOrderTracker.Tests/WorkOrderTracker.Tests.csproj" />
+  </Folder>
+</Solution>
